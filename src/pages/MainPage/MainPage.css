@@ -1,0 +1,49 @@
+.main-page {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #c3f0ca, #a2d2ff);
+    overflow: hidden;
+    padding: 2rem;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 1rem;
+    color: #333;
+}
+
+.page-subtitle {
+    text-align: center;
+    color: #444;
+    font-style: italic;
+    margin-bottom: 2rem;
+}
+
+.content-area {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+}
+
+.card {
+    width: 280px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1.2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+    margin-bottom: 0.5rem;
+    color: #222;
+}
+
+.card p {
+    color: #333;
+}
